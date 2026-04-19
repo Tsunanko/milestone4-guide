@@ -1,0 +1,140 @@
+site_name: 42 Tokyo Milestone 4 Guide
+site_description: CPP Modules・cub3D・NetPractice・Exam の統合解説サイト
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: ja
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: ダークモードへ
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: ライトモードへ
+  font:
+    text: Noto Sans JP
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang:
+        - ja
+        - en
+
+nav:
+  - はじめに: index.md
+  - 入門:
+      - C→C++入門: intro/c-vs-cpp.md
+      - 開発環境: intro/setup.md
+      - 対応表チートシート: intro/cheatsheet.md
+      - ディフェンスの流れ: intro/defense-flow.md
+  - CPP Modules:
+      - cpp/index.md
+      - cpp00:
+          - cpp/cpp00/index.md
+          - ex00 Megaphone: cpp/cpp00/ex00-megaphone.md
+          - ex01 PhoneBook: cpp/cpp00/ex01-phonebook.md
+          - ex02 Account: cpp/cpp00/ex02-account.md
+          - 評価対策: cpp/cpp00/eval.md
+      - cpp01:
+          - cpp/cpp01/index.md
+          - ex00 Zombie: cpp/cpp01/ex00-zombie.md
+          - ex01 zombieHorde: cpp/cpp01/ex01-zombie-horde.md
+          - ex02 Brain: cpp/cpp01/ex02-brain.md
+          - ex03 Weapon: cpp/cpp01/ex03-weapon.md
+          - ex04 Sed: cpp/cpp01/ex04-sed.md
+          - ex05 Harl: cpp/cpp01/ex05-harl.md
+          - ex06 Harl filter: cpp/cpp01/ex06-harl-filter.md
+          - 評価対策: cpp/cpp01/eval.md
+      - cpp02:
+          - cpp/cpp02/index.md
+          - ex00 Fixed (OCF): cpp/cpp02/ex00-fixed-canon.md
+          - ex01 Fixed (変換): cpp/cpp02/ex01-fixed-constructors.md
+          - ex02 Fixed (演算子): cpp/cpp02/ex02-fixed-operators.md
+          - ex03 BSP: cpp/cpp02/ex03-bsp.md
+          - 評価対策: cpp/cpp02/eval.md
+      - cpp03:
+          - cpp/cpp03/index.md
+          - ex00 ClapTrap: cpp/cpp03/ex00-claptrap.md
+          - ex01 ScavTrap: cpp/cpp03/ex01-scavtrap.md
+          - ex02 FragTrap: cpp/cpp03/ex02-fragtrap.md
+          - ex03 DiamondTrap: cpp/cpp03/ex03-diamondtrap.md
+          - 評価対策: cpp/cpp03/eval.md
+      - cpp04:
+          - cpp/cpp04/index.md
+          - ex00 Animal: cpp/cpp04/ex00-polymorphism.md
+          - ex01 Brain: cpp/cpp04/ex01-brain.md
+          - ex02 Abstract: cpp/cpp04/ex02-abstract.md
+          - ex03 Materia: cpp/cpp04/ex03-materia.md
+          - 評価対策: cpp/cpp04/eval.md
+  - cub3D:
+      - cub3d/index.md
+      - 01. 概要とビルド: cub3d/01-overview.md
+      - 02. パーサー: cub3d/02-parser.md
+      - 03. レイキャスティング: cub3d/03-raycasting.md
+      - 04. レンダリング: cub3d/04-rendering.md
+      - 05. 入力処理: cub3d/05-input.md
+      - 06. メモリ管理: cub3d/06-memory.md
+      - 評価対策: cub3d/eval.md
+  - NetPractice:
+      - netpractice/index.md
+  - Exam:
+      - exam/index.md
+  - リファレンス:
+      - 用語集: reference/glossary.md
+      - 提出前チェック: reference/submit-check.md
